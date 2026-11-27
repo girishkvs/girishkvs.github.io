@@ -50,16 +50,17 @@ and [coverage, sampling, and retention](https://developers.cloudflare.com/web-an
 
 ## Update the site
 
-- Edit `index.html` for the biography, work experience, education, projects,
-  contributions, standards/community participation, talks, and reviewing or judging.
+- Edit `index.html` for the biography, recent news, work experience, education,
+  publications, projects, open-source contributions, security research,
+  standards/community participation, talks, and reviewing, judging or community roles.
 - Keep `projects/mcp-pacemaker/index.html` a short product overview, not a
   copy of the operational documentation. Aim for 200–250 main-content words,
   with a hard cap of 275 including the collapsed demo caption.
-- Link both published release lines: 2.0.1 is current 2.x (`latest`), and
-  1.3.1 is maintained 1.3.x (`legacy`). Use their exact npm version URLs
+- Link both published release lines: 2.1.2 is current 2.x (`latest`), and
+  1.3.2 is maintained 1.3.x (`legacy`). Use their exact npm version URLs
   and link the full guides for setup, upgrades and removal.
-- The unchanged demo GIF was recorded with 2.0.1. It is not evidence for
-  1.3.1, a speed benchmark, or general cross-editor compatibility.
+- The demo GIF (`demo-2.1.0.gif`) was recorded with 2.1.0. It is not evidence
+  for 1.3.x, a speed benchmark, or general cross-editor compatibility.
 - Keep MCP Pacemaker as the featured project. rostrum is a regular project
   record on the homepage, linked to `/projects/rostrum/`.
 - Keep `projects/rostrum/index.html` to the same limits as the Pacemaker
@@ -71,7 +72,8 @@ and [coverage, sampling, and retention](https://developers.cloudflare.com/web-an
   (a single 60-minute take cut to 33 minutes) was approved for publication by
   Girish on 19 Oct 2026; the published recording runs 32:35.
 - Keep the homepage's `ProfilePage` / `Person` metadata aligned with visible
-  public facts and the existing GitHub and LinkedIn links.
+  public facts. Its `sameAs` list matches the "Find me online" links. Add
+  `ScholarlyArticle` entries only once a paper is published with a working DOI.
 - Keep the completed San Francisco speaking entry distinct from upcoming
   appearances. Its `Slides (PDF, 15 pages)` link points to the reviewed
   presented-slide export at `talks/sreday-san-francisco-2026-10-02.pdf`.
@@ -91,9 +93,12 @@ and [coverage, sampling, and retention](https://developers.cloudflare.com/web-an
   from main-conference reviewing. Do not describe a reviewer-pool registration
   or an application as completed professional service.
 - Keep review invitations distinct from accepted assignments or completed reviews.
+  An accepted reviewer role with reviews in progress can be listed as
+  `Reviewer · year`. Leave reviewer pools off until a manuscript is assigned.
   Do not publish manuscript titles, review-system links, or confidential review material.
 - Keep reviewer entries brief: venue, role, year, and at most a short topic
   description. Leave out review counts, submission dates, and process detail.
+- Do not link speaker, reviewer or judge certificates, or credential pages.
 - Distinguish community participation and open contributions from formal governance
   roles, maintainership, or merged work. Recheck linked PR statuses when updating.
 - Verify the publisher and repository of a package listing before linking to it.
@@ -101,12 +106,20 @@ and [coverage, sampling, and retention](https://developers.cloudflare.com/web-an
   the descriptions. Use the resume to check facts, roles, and dates, not as copy
   to paste. Write short personal summaries rather than an achievement-bullet inventory.
 - Do not add unverified revenue, financial, or customer details.
-- Keep PR links together in Standards & communities, with visible labels in
-  `#number` format and descriptive accessible labels.
+- Put code PR links in Open source, and specification proposals (MCP SEPs,
+  OpenTelemetry semantic conventions) in Standards & communities. Use visible
+  labels in `#number` format and descriptive accessible labels.
+- List papers with the venue and status the organizers give: "Accepted, to
+  appear" until published. Show a DOI as text until it resolves, then link it.
+- Security research lists only credits a project has published. Leave out
+  advisories still in triage or private, and any count of private reports.
+- Keep Recent to the last two months, newest first, one line and one link
+  per item.
 - Link speaking appearances to the actual session/speaker page, and link Usher
   to its official VS Code and Edge listings.
 - Do not add private documents, credentials, unpublished manuscripts, or personal
-  contact details that have not been approved for publication.
+  contact details that have not been approved for publication. Do not link a
+  résumé, CV or other unlisted documents.
 
 ## GitHub Pages
 
