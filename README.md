@@ -50,9 +50,19 @@ and [coverage, sampling, and retention](https://developers.cloudflare.com/web-an
 
 ## Update the site
 
-- Edit `index.html` for the biography, recent news, work experience, education,
-  publications, projects, open-source contributions, security research,
-  standards/community participation, talks, and reviewing, judging or community roles.
+- The homepage (`index.html`) is a short introduction: intro, experience,
+  security research, projects, writing and talks, reviewing and judging,
+  education, and contact. Keep it to about 1,000 words and 60 links. To add
+  something, replace a homepage item rather than adding a row, and keep each
+  fact in one place.
+- `contributions/index.html` holds the full record: Latest, security research
+  with every public link, merged open-source work by project, open proposals,
+  standards and communities, all talks, reviewing and service (including
+  memberships), and research profiles.
+- Keep the old homepage anchors (`#publications`, `#open-source`, `#standards`,
+  `#contributions`, `#education`, and the talk ids such as
+  `#sreday-sf-2026-10-02`) so older links and printed QR codes still land in
+  the right place.
 - Keep `projects/mcp-pacemaker/index.html` a short product overview, not a
   copy of the operational documentation. Aim for 200–250 main-content words,
   with a hard cap of 275 including the collapsed demo caption.
@@ -72,7 +82,8 @@ and [coverage, sampling, and retention](https://developers.cloudflare.com/web-an
   (a single 60-minute take cut to 33 minutes) was approved for publication by
   Girish on 19 Oct 2026; the published recording runs 32:35.
 - Keep the homepage's `ProfilePage` / `Person` metadata aligned with visible
-  public facts. Its `sameAs` list matches the "Find me online" links. Add
+  public facts. Its `sameAs` list covers the profile links on the homepage and
+  on `/contributions/`. Add
   `ScholarlyArticle` entries only once a paper is published with a working DOI.
 - Keep the completed San Francisco speaking entry distinct from upcoming
   appearances. Its `Slides (PDF, 15 pages)` link points to the reviewed
@@ -106,15 +117,20 @@ and [coverage, sampling, and retention](https://developers.cloudflare.com/web-an
   the descriptions. Use the resume to check facts, roles, and dates, not as copy
   to paste. Write short personal summaries rather than an achievement-bullet inventory.
 - Do not add unverified revenue, financial, or customer details.
-- Put code PR links in Open source, and specification proposals (MCP SEPs,
-  OpenTelemetry semantic conventions) in Standards & communities. Use visible
-  labels in `#number` format and descriptive accessible labels.
+- Keep PR links on `/contributions/`: merged work by project, and open
+  proposals in their own section. Use plain labels with the number, such as
+  "Skills extension (#1856)", and descriptive accessible labels where the
+  visible label is short.
 - List papers with the venue and status the organizers give: "Accepted, to
   appear" until published. Show a DOI as text until it resolves, then link it.
 - Security research lists only credits a project has published. Leave out
   advisories still in triage or private, and any count of private reports.
-- Keep Recent to the last two months, newest first, one line and one link
-  per item.
+  On the homepage, give each project one entry: the CVE or advisory ID linked
+  to the official record, the severity, the credit (for example Reporter, or
+  Reported and fixed), and one line of detail. Put every other link and the
+  full detail on `/contributions/#security`.
+- Keep Latest on `/contributions/` to the last two months, newest first, one
+  line per item linking to its entry. The homepage has no news list.
 - Link speaking appearances to the actual session/speaker page, and link Usher
   to its official VS Code and Edge listings.
 - Do not add private documents, credentials, unpublished manuscripts, or personal
@@ -128,8 +144,8 @@ GitHub Pages to serve the files without Jekyll processing.
 
 The `CNAME` file declares `girishkonda.com` as the custom domain. Each page's
 canonical and Open Graph URLs, the sitemap location in `robots.txt`, and
-the URLs in `sitemap.xml` must use the same domain. Project page routes
-are `/projects/mcp-pacemaker/` and `/projects/rostrum/`.
+the URLs in `sitemap.xml` must use the same domain. Page routes are
+`/contributions/`, `/projects/mcp-pacemaker/` and `/projects/rostrum/`.
 
 Configure the custom domain in GitHub Pages before pointing DNS at GitHub.
 The apex domain uses GitHub Pages' published A records; `www` is a CNAME to

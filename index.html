@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="./styles.css">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Girish Konda | Distributed Systems &amp; Agent Infrastructure">
-    <meta property="og:description" content="Principal Software Engineer at Microsoft Fabric. Experience, publications, open-source and security work, speaking, and peer review.">
+    <meta property="og:description" content="Principal Software Engineer at Microsoft Fabric. Experience, projects, security research, writing, and talks.">
     <meta property="og:url" content="https://girishkonda.com/">
     <meta name="twitter:card" content="summary">
     <script type="application/ld+json">
@@ -73,13 +73,11 @@
         <a class="brand" href="#about">Girish Konda</a>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="#experience">Experience</a>
-          <a href="#publications">Publications</a>
-          <a href="#work">Projects</a>
-          <a href="#open-source">Open source</a>
           <a href="#security">Security</a>
-          <a href="#standards">Standards</a>
-          <a href="#talks">Talks</a>
+          <a href="#work">Projects</a>
+          <a href="#talks">Writing &amp; talks</a>
           <a href="#service">Reviewing</a>
+          <a href="/contributions/">Contributions</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -98,8 +96,9 @@
           </p>
           <p>
             Outside my day-to-day platform work, I build open-source developer
-            tools, contribute upstream, speak about reliability and agent
-            workflows, and take part in peer review and judging.
+            tools, contribute upstream, report security issues through coordinated
+            disclosure, speak and write about reliability and AI agents, and
+            review for workshops and journals.
           </p>
         </div>
         <aside class="profile-details" aria-label="Profile details and links">
@@ -109,43 +108,14 @@
             <div>
               <dt>Find me online</dt>
               <dd class="profile-links">
+                <a href="mailto:hello@girishkonda.com">Email</a>
                 <a href="https://github.com/girishkvs">GitHub: girishkvs</a>
                 <a href="https://github.com/kondv">GitHub: kondv</a>
                 <a href="https://www.linkedin.com/in/venkatasaigirishkonda/">LinkedIn</a>
-                <a href="https://orcid.org/0009-0009-6195-3546">ORCID</a>
-                <a href="https://researcherid.com/rid/QXK-3518-2026">Web of Science</a>
-                <a href="https://datatracker.ietf.org/person/Girish%20Konda">IETF Datatracker</a>
               </dd>
             </div>
           </dl>
         </aside>
-      </section>
-
-      <section class="profile-section" id="recent" aria-labelledby="recent-title">
-        <div class="section-label">
-          <h2 id="recent-title">Recent</h2>
-          <p>Latest news.</p>
-        </div>
-        <div class="section-content">
-          <article class="record">
-            <h3>November 2026</h3>
-            <ul class="detail-list">
-              <li>Posted revision -03 of my <a href="https://datatracker.ietf.org/doc/draft-konda-agentproto-evaluation-state/">IETF Internet-Draft</a>. Nine drafts by other authors reference it.</li>
-              <li>CPython published <a href="https://www.cve.org/CVERecord?id=CVE-2026-107784">CVE-2026-107784</a> for a <code>tarfile</code> issue I reported.</li>
-              <li>My paper was accepted at <a href="#publications">WLLFM 2026</a>, held with IEEE BigData 2026.</li>
-              <li>AI Engineer published my CODE Summit 2026 talk and aired it on the Day 1 livestream: <a href="https://ai.engineer/code/2026/talks/online-subagent-distributed-systems">talk page</a>, <a href="https://www.youtube.com/watch?v=DxP5aW4VknQ">recording</a>, <a href="https://www.youtube.com/watch?v=ZZ19zhYnDKY&amp;t=23874s">livestream</a>.</li>
-              <li>External Secrets Operator published <a href="https://github.com/external-secrets/external-secrets/security/advisories/GHSA-ghx2-3pvr-6px5">GHSA-ghx2-3pvr-6px5</a> (High), crediting me as reporter.</li>
-              <li>MCP C# SDK <a href="https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.4.0">v2.4.0</a> shipped my implementation of the Skills extension.</li>
-            </ul>
-          </article>
-          <article class="record">
-            <h3>October 2026</h3>
-            <ul class="detail-list">
-              <li>My paper was accepted at <a href="#publications">WoAIS &rsquo;26</a>, held with ACM/IFIP Middleware 2026.</li>
-              <li>Joined the organizing team of <a href="https://lynnwood.aitinkerers.org/">AI Tinkerers Lynnwood</a>.</li>
-            </ul>
-          </article>
-        </div>
       </section>
 
       <section class="profile-section" id="experience" aria-labelledby="experience-title">
@@ -169,14 +139,13 @@
                 cloud platform allocates compute, measures consumption, and
                 bills for it. I led
                 <a href="https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-on-demand-billing-and-zero-provisioned-f0-capacity-preview/5377585">on-demand billing and zero-provisioned (F0) capacity</a>
-                to public preview in November 2026. I also designed the
-                key-access architecture for Fabric
+                to public preview in November 2026, designed the key-access
+                architecture for
                 <a href="https://learn.microsoft.com/en-us/fabric/security/workspace-customer-managed-keys">customer-managed keys</a>,
                 and led customer-managed keys and
                 <a href="https://learn.microsoft.com/en-us/fabric/security/security-workspace-level-private-links-overview">workspace-level private links</a>
-                to general availability. My work connects that control plane
-                with enterprise security and service reliability, and extends
-                into MCP-based tools for engineering and incident investigation.
+                to general availability. My work also extends into MCP-based
+                tools for engineering and incident investigation.
               </p>
             </div>
           </article>
@@ -187,28 +156,276 @@
             </div>
             <div class="employment-position">
               <div class="position-heading">
-                <h4>Software Development Engineer</h4>
+                <h4>Software Development Engineer, Machine Learning</h4>
                 <p class="record-period"><time datetime="2017-02">Feb 2017</time> &ndash; <time datetime="2018-10">Oct 2018</time></p>
               </div>
-              <p class="position-summary">
-                I built conversational systems for Amazon Customer Service,
-                connecting pluggable ML models to a TensorFlow serving layer.
-                We piloted the platform with support agents worldwide.
-              </p>
+              <p class="position-summary">I built conversational systems for Amazon Customer Service, connecting pluggable ML models to a TensorFlow serving layer.</p>
             </div>
             <div class="employment-position">
               <div class="position-heading">
                 <h4>Software Development Engineer</h4>
                 <p class="record-period"><time datetime="2016-07">Jul 2016</time> &ndash; <time datetime="2017-02">Feb 2017</time></p>
               </div>
-              <p class="position-summary">
-                At AWS, I worked with hardware and infrastructure teams on how
-                data-center racks were allocated. Turning those planning
-                constraints into software reduced manual work and made better
-                use of the hardware.
-              </p>
+              <p class="position-summary">At AWS, I turned data-center rack planning constraints into software, which reduced manual work and made better use of the hardware.</p>
             </div>
           </article>
+        </div>
+      </section>
+
+      <section class="profile-section" id="security" aria-labelledby="security-title">
+        <div class="section-label">
+          <h2 id="security-title">Security research</h2>
+          <p>Published credits from coordinated disclosure.</p>
+        </div>
+        <div class="section-content">
+          <p class="section-lead">One CVE and one published GitHub security advisory, plus credited fixes in Open Policy Agent, Keycloak, Fluent Bit, and Ghidra.</p>
+          <ul class="credit-list">
+            <li>
+              <div class="credit-head">
+                <h3>CPython</h3>
+                <p class="credit-meta"><a href="https://www.cve.org/CVERecord?id=CVE-2026-107784">CVE-2026-107784</a> &middot; Medium &middot; Reporter</p>
+              </div>
+              <p><code>tarfile</code> extraction filters accepted drive-relative paths on Windows. I proposed the initial fix.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <h3>External Secrets Operator</h3>
+                <p class="credit-meta"><a href="https://github.com/external-secrets/external-secrets/security/advisories/GHSA-ghx2-3pvr-6px5">GHSA-ghx2-3pvr-6px5</a> &middot; High (7.7) &middot; Reporter</p>
+              </div>
+              <p>A disabled <code>ClusterSecretStore</code> reconciler could be bypassed through <code>sourceRef.storeRef</code>. Fixed in v2.15.0.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <h3>Open Policy Agent</h3>
+                <p class="credit-meta"><a href="https://github.com/open-policy-agent/opa/releases/tag/v1.22.0">v1.22.0</a> &middot; Reported and fixed, 4 issues</p>
+              </div>
+              <p>Fixes for decision-log masking and the TLS documentation.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <h3>Keycloak</h3>
+                <p class="credit-meta"><a href="https://github.com/keycloak/keycloak/issues/54046">Issue #54046</a> &middot; Reporter</p>
+              </div>
+              <p>The Trusted Hosts client registration policy didn&rsquo;t constrain <code>post_logout_redirect_uris</code>. Fixed, and backported to 26.8.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <h3>Fluent Bit</h3>
+                <p class="credit-meta"><a href="https://fluentbit.io/announcements/v5.2.0/">v5.2.0</a> &middot; Reporter and contributor</p>
+              </div>
+              <p>Three issues, fixed in v5.2.0 and named in the release announcement.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <h3>Ghidra</h3>
+                <p class="credit-meta"><a href="https://github.com/NationalSecurityAgency/ghidra/issues/10292">Issue #10292</a> &middot; Reporter</p>
+              </div>
+              <p>The UNC check on library paths missed forward-slash paths. Fixed for 12.3; the team then used my suggested fix for mixed slashes.</p>
+            </li>
+          </ul>
+          <p class="section-more" id="open-source"><span id="standards"></span><span id="contributions"></span><a href="/contributions/#security">Full details, fixes, and backports</a></p>
+        </div>
+      </section>
+
+      <section class="profile-section" id="work" aria-labelledby="work-title">
+        <div class="section-label">
+          <h2 id="work-title">Projects</h2>
+          <p>Selected open-source work.</p>
+        </div>
+        <div class="section-content">
+          <article class="record project-record project-featured">
+            <p class="project-kicker">Featured project</p>
+            <div class="record-heading">
+              <h3><a href="/projects/mcp-pacemaker/">MCP Pacemaker</a></h3>
+              <span class="record-meta">Agent infrastructure &middot; Open source</span>
+            </div>
+            <p class="project-lead">
+              Keep your MCP servers running outside the editor: a local bridge
+              supervises the servers your editors and agent CLIs use, so closing
+              a CLI no longer kills them.
+            </p>
+            <ul class="detail-list">
+              <li>Runs servers independently, with supervision and auto-start on Windows, macOS, and Linux.</li>
+              <li>Isolates sessions by default, with opt-in pre-warming and shared-process modes.</li>
+              <li>Keeps authentication, configuration, health checks, and logs in one place.</li>
+            </ul>
+            <p class="record-links project-featured-links">
+              <a href="/projects/mcp-pacemaker/">Overview &amp; demo</a>
+              <a href="https://github.com/girishkvs/mcp-pacemaker">Explore the project on GitHub</a>
+              <a href="https://www.npmjs.com/package/mcp-pacemaker">Get it on npm</a>
+            </p>
+          </article>
+          <article class="record project-record">
+            <div class="record-heading">
+              <h3><a href="/projects/rostrum/">rostrum</a></h3>
+              <span class="record-meta">Python &middot; CLI &amp; MCP server</span>
+            </div>
+            <p>Clean up talk recordings, by hand or through your agent. rostrum finds redos, retakes, repeats and dead air, lets you review every cut, then renders with ffmpeg. It grew out of the scripts that cut my Conf42 talk from a single 60-minute take to 33 minutes.</p>
+            <p class="record-links">
+              <a href="/projects/rostrum/">Overview &amp; demo</a>
+              <a href="https://pypi.org/project/rostrum/">Package on PyPI</a>
+            </p>
+          </article>
+          <article class="record project-record">
+            <div class="record-heading">
+              <h3><a href="https://github.com/girishkvs/usher">Usher</a></h3>
+              <span class="record-meta">TypeScript &middot; VS Code &amp; browsers</span>
+            </div>
+            <p>A Markdown and Mermaid reader for VS Code and the browser, with readable diagrams, syntax highlighting, reading themes, and a live table of contents. All rendering stays local.</p>
+            <p class="record-links">
+              <a href="https://marketplace.visualstudio.com/items?itemName=girishkvs.usher">VS Code Marketplace</a>
+              <a href="https://microsoftedge.microsoft.com/addons/detail/aeepoobopfolppmebnhihgogcplnfjhe">Microsoft Edge Add-ons</a>
+            </p>
+          </article>
+          <article class="record project-record">
+            <div class="record-heading">
+              <h3><a href="https://github.com/girishkvs/hearth">Hearth</a></h3>
+              <span class="record-meta">Swift &middot; macOS</span>
+            </div>
+            <p>Control macOS system idle sleep from the menu bar, the command line, or a local web interface.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="profile-section" id="talks" aria-labelledby="talks-title">
+        <div class="section-label">
+          <h2 id="talks-title">Writing &amp; talks</h2>
+          <p>Papers, an Internet-Draft, and talks.</p>
+        </div>
+        <div class="section-content">
+          <article class="record" id="publications">
+            <h3>Why &ldquo;Succeeded&rdquo; Is Not Enough: Four Axes for Measuring Production Agents</h3>
+            <p>WoAIS &rsquo;26 at ACM/IFIP Middleware 2026 &middot; Accepted, to appear &middot; Talk on 14 Dec (remote)</p>
+            <p class="record-links">
+              <a href="https://www.serverlesscomputing.org/woais2/program.html">Workshop program</a>
+            </p>
+          </article>
+          <article class="record">
+            <h3>Your MCP Servers Die Every Time the CLI Exits: Inside MCP Pacemaker&rsquo;s Supervised Bridge</h3>
+            <p>WLLFM 2026 at IEEE BigData 2026 &middot; Accepted, to appear &middot; Talk on 15 Dec in Phoenix</p>
+            <p class="record-links">
+              <a href="https://appliedmachinelearning-lab.github.io/wllfm2026/">Workshop</a>
+            </p>
+          </article>
+          <article class="record">
+            <h3>Preserving Evaluation State in Agent Protocol Decisions</h3>
+            <p>Individual IETF Internet-Draft, revision -03. Referenced by nine drafts by other authors (November 2026).</p>
+            <p class="record-links">
+              <a href="https://datatracker.ietf.org/doc/draft-konda-agentproto-evaluation-state/">Datatracker</a>
+            </p>
+          </article>
+          <article class="record" id="aie-code-2026-11-10">
+            <h3>Sub-Agents Are a Distributed System (And Nobody Gave You a Consistency Model)</h3>
+            <p>AI Engineer CODE Summit 2026, online track &middot; Nov 2026</p>
+            <p class="record-links">
+              <a href="https://www.youtube.com/watch?v=DxP5aW4VknQ">Watch on YouTube</a>
+              <a href="https://ai.engineer/code/2026/talks/online-subagent-distributed-systems">Talk page</a>
+              <a href="https://www.youtube.com/watch?v=ZZ19zhYnDKY&amp;t=23874s">Day 1 livestream</a>
+            </p>
+          </article>
+          <article class="record" id="sreday-sf-2026-10-02">
+            <h3>A Thousand Alerts a Day, and One Real Incident Hiding In Them</h3>
+            <p><span id="sreday-dallas-2026-10-23"></span>SREday San Francisco and SREday Dallas &middot; Oct 2026</p>
+            <p class="record-links">
+              <a href="https://sreday.com/2026-san-francisco-q4/Girish_Konda_Microsoft_A_Thousand_Alerts_a_Day__and_One_Real_Incident_Hiding_In_Them.html#speakers-section">Talk page</a>
+              <a href="/talks/sreday-san-francisco-2026-10-02.pdf" type="application/pdf">Slides (PDF, 15 pages)</a>
+            </p>
+          </article>
+          <article class="record" id="conf42-ff-2026-10-15">
+            <h3>Your Agent Is Confidently Wrong: Guardrails for Agentic AI in Real Engineering Work</h3>
+            <p>Conf42 Feature Flags &middot; Oct 2026</p>
+            <p class="record-links">
+              <a href="https://www.youtube.com/watch?v=9VbGcnTuUCk">Watch on YouTube</a>
+              <a href="/talks/conf42-feature-flags-2026-10-15.pdf" type="application/pdf">Slides (PDF, 24 pages)</a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="profile-section" id="service" aria-labelledby="service-title">
+        <div class="section-label">
+          <h2 id="service-title">Reviewing &amp; judging</h2>
+          <p>Peer review, awards judging, and community.</p>
+        </div>
+        <div class="section-content">
+          <h3 class="list-heading">Peer review</h3>
+          <ul class="credit-list role-list">
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://agenticse-aaai.github.io/">AgenticSE Workshop at AAAI 2027</a></span>
+                <p class="credit-meta">Reviewer &middot; 2027</p>
+              </div>
+              <p>Agentic Software Engineering.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://spf-llm-2026.github.io/spf-llm-workshop.github.io/">SPF-LLM Workshop at AAAI 2027</a></span>
+                <p class="credit-meta">Reviewer &middot; 2027</p>
+              </div>
+              <p>Security and Privacy Foundations for LLMs.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://trust4rsi-agent.github.io/AAAI2027/">TEA-OS Workshop at AAAI 2027</a></span>
+                <p class="credit-meta">Reviewer &middot; 2027</p>
+              </div>
+              <p>Trustworthy Evolution of AI Agents.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://hcrs2027.github.io/">HCRS Workshop at WWW 2027</a></span>
+                <p class="credit-meta">Reviewer &middot; 2027</p>
+              </div>
+              <p>Human-Centered Recommender Systems.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://evalscience.org/">AgentEvalSci 2026 Symposium</a></span>
+                <p class="credit-meta">Reviewer &middot; 2026</p>
+              </div>
+              <p>Agent Evaluation Science.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://clea-neurips.github.io/">CLEA Workshop at NeurIPS 2026</a></span>
+                <p class="credit-meta">Reviewer &middot; 2026</p>
+              </div>
+              <p>Continual Learning for Enterprise AI Agents.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://ieeeaccess.ieee.org/">IEEE Access</a></span>
+                <p class="credit-meta">Reviewer &middot; 2026</p>
+              </div>
+            </li>
+          </ul>
+          <h3 class="list-heading">Judging</h3>
+          <ul class="credit-list role-list">
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://www.siia.net/codie-awards/">SIIA CODiE Awards</a></span>
+                <p class="credit-meta">Judge &middot; 2026</p>
+              </div>
+              <p>Leadership &amp; Impact Awards.</p>
+            </li>
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://globeeawards.com/">Globee Awards</a></span>
+                <p class="credit-meta">Judge &middot; 2026</p>
+              </div>
+              <p>Innovation, Leadership, Business, and Impact programs.</p>
+            </li>
+          </ul>
+          <h3 class="list-heading">Community</h3>
+          <ul class="credit-list role-list">
+            <li>
+              <div class="credit-head">
+                <span class="credit-name"><a href="https://lynnwood.aitinkerers.org/">AI Tinkerers Lynnwood</a></span>
+                <p class="credit-meta">Chapter organizer &middot; 2026</p>
+              </div>
+            </li>
+          </ul>
+          <p class="section-more"><a href="/contributions/#service">Reviewing and service details</a></p>
         </div>
       </section>
 
@@ -238,525 +455,6 @@
               <p class="record-period"><time datetime="2014-05">May 2014</time></p>
             </div>
             <p>Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="profile-section" id="publications" aria-labelledby="publications-title">
-        <div class="section-label">
-          <h2 id="publications-title">Publications</h2>
-          <p>Papers, an Internet-Draft, and writing.</p>
-        </div>
-        <div class="section-content">
-          <article class="record">
-            <h3>Why &ldquo;Succeeded&rdquo; Is Not Enough: Four Axes for Measuring Production Agents</h3>
-            <p>WoAIS &rsquo;26, the Second International Workshop on AI and Serverless, held with ACM/IFIP Middleware 2026, Tarragona, Spain. ACM. Accepted, to appear. DOI 10.1145/3861043.3861055.</p>
-            <p class="record-links">
-              <a href="https://www.serverlesscomputing.org/woais2/program.html">Workshop program</a>
-            </p>
-          </article>
-          <article class="record">
-            <h3>Your MCP Servers Die Every Time the CLI Exits: Inside MCP Pacemaker&rsquo;s Supervised Bridge</h3>
-            <p>WLLFM 2026, the Fourth Workshop on Large Language and Foundation Models, held with IEEE BigData 2026, Phoenix, Arizona. Accepted, to appear in the IEEE BigData 2026 proceedings.</p>
-            <p class="record-links">
-              <a href="https://appliedmachinelearning-lab.github.io/wllfm2026/">Workshop</a>
-              <a href="/projects/mcp-pacemaker/">MCP Pacemaker</a>
-            </p>
-          </article>
-          <article class="record">
-            <h3>Preserving Evaluation State in Agent Protocol Decisions</h3>
-            <p>IETF Internet-Draft <code>draft-konda-agentproto-evaluation-state</code>, revision -03, November 2026. Individual submission.</p>
-            <p class="record-links">
-              <a href="https://datatracker.ietf.org/doc/draft-konda-agentproto-evaluation-state/">Datatracker</a>
-              <a href="https://github.com/girishkvs/ietf-agent-evidence">Test cases</a>
-            </p>
-          </article>
-          <article class="record">
-            <h3>Your MCP Servers Die Every Time the CLI Exits</h3>
-            <p>Article on MCP Pacemaker, October 2026.</p>
-            <p class="record-links">
-              <a href="https://medium.com/@girish.sai1/your-mcp-servers-die-every-time-the-cli-exits-af91aa63244e">Medium</a>
-              <a href="https://girishkonda.substack.com/p/your-mcp-servers-die-every-time-the">Substack</a>
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="profile-section" id="work" aria-labelledby="work-title">
-        <div class="section-label">
-          <h2 id="work-title">Projects</h2>
-          <p>Selected open-source work.</p>
-        </div>
-        <div class="section-content">
-          <article class="record project-record project-featured">
-            <p class="project-kicker">Featured project</p>
-            <div class="record-heading">
-              <h3><a href="/projects/mcp-pacemaker/">MCP Pacemaker</a></h3>
-              <span class="record-meta">Agent infrastructure &middot; Open source</span>
-            </div>
-            <p class="project-lead">
-              A managed local runtime for the tools behind AI agents.
-              MCP Pacemaker separates tool-server lifecycles from the editors
-              and CLIs that use them, bringing supervision, authentication,
-              configuration, and diagnostics into one place.
-            </p>
-            <p>
-              I built it to make an agent workspace easier to operate across
-              sessions and hosts, instead of treating every tool server as a
-              disposable editor subprocess.
-            </p>
-            <ul class="detail-list">
-              <li>Runs MCP servers independently, with process supervision and auto-start across Windows, macOS, and Linux.</li>
-              <li>Connects editors and agent CLIs through standard MCP transports, with configurable isolation, pre-warming, and shared-process modes.</li>
-              <li>Centralizes pluggable authentication, expiry-aware credential refresh, and scheduled server recycling.</li>
-              <li>Combines configuration planning and backups with live web and terminal dashboards, health checks, durable logs, and process-launch metrics.</li>
-            </ul>
-            <p class="record-links project-featured-links">
-              <a href="/projects/mcp-pacemaker/">Overview &amp; demo</a>
-              <a href="https://github.com/girishkvs/mcp-pacemaker">Explore the project on GitHub</a>
-              <a href="https://www.npmjs.com/package/mcp-pacemaker">Get it on npm</a>
-            </p>
-          </article>
-          <article class="record project-record">
-            <div class="record-heading">
-              <h3><a href="/projects/rostrum/">rostrum</a></h3>
-              <span class="record-meta">Python &middot; CLI &amp; MCP server</span>
-            </div>
-            <p>Clean up talk recordings, by hand or through your agent. rostrum finds redos, retakes, repeats and dead air, lets you review every cut, then renders with ffmpeg and verifies sync at every join. It grew out of the scripts that cut my Conf42 talk from a single 60-minute take to 33 minutes.</p>
-            <p class="record-links">
-              <a href="/projects/rostrum/">Overview &amp; demo</a>
-              <a href="https://github.com/girishkvs/rostrum">Source on GitHub</a>
-              <a href="https://pypi.org/project/rostrum/">Package on PyPI</a>
-            </p>
-          </article>
-          <article class="record project-record">
-            <div class="record-heading">
-              <h3><a href="https://github.com/girishkvs/usher">Usher</a></h3>
-              <span class="record-meta">TypeScript &middot; VS Code &amp; browsers</span>
-            </div>
-            <p>A Markdown and Mermaid reader for VS Code and the browser. One shared renderer brings readable diagrams, syntax highlighting, reading themes, and a live table of contents to both environments, with all rendering kept local.</p>
-            <p class="record-links">
-              <a href="https://marketplace.visualstudio.com/items?itemName=girishkvs.usher">VS Code Marketplace</a>
-              <a href="https://microsoftedge.microsoft.com/addons/detail/aeepoobopfolppmebnhihgogcplnfjhe">Microsoft Edge Add-ons</a>
-            </p>
-          </article>
-          <article class="record project-record">
-            <div class="record-heading">
-              <h3><a href="https://github.com/girishkvs/hearth">Hearth</a></h3>
-              <span class="record-meta">Swift &middot; macOS</span>
-            </div>
-            <p>Control macOS system idle sleep from the menu bar, the command line, or a local web interface.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="profile-section" id="open-source" aria-labelledby="open-source-title">
-        <div class="section-label">
-          <h2 id="open-source-title">Open source</h2>
-          <p>Merged upstream contributions.</p>
-        </div>
-        <div class="section-content">
-          <article class="record">
-            <div class="record-heading">
-              <h3>Model Context Protocol C# SDK</h3>
-              <span class="record-meta">Contributor</span>
-            </div>
-            <p>Implemented the experimental Skills extension, plus two test reliability fixes. All three shipped in v2.4.0, credited in the release notes.</p>
-            <p class="record-links">
-              <span class="link-label">C# SDK</span>
-              <a href="https://github.com/modelcontextprotocol/csharp-sdk/pull/1856" aria-label="MCP C# SDK pull request 1856: Skills extension">#1856</a>
-              <a href="https://github.com/modelcontextprotocol/csharp-sdk/pull/1950" aria-label="MCP C# SDK pull request 1950: test discovery timeouts for Sampling_Stdio">#1950</a>
-              <a href="https://github.com/modelcontextprotocol/csharp-sdk/pull/1955" aria-label="MCP C# SDK pull request 1955: task store cancellation test">#1955</a>
-              <a href="https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.4.0">v2.4.0 release notes</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Agent2Agent (A2A)</h3>
-              <span class="record-meta">SDK contributor</span>
-            </div>
-            <p>Added v1 push-notification storage and delivery to the .NET SDK server, shipped in v1.0.0-preview3, and preserved explicit JSON nulls in the Java SDK&rsquo;s gRPC mappings.</p>
-            <p class="record-links">
-              <span class="link-label">.NET SDK</span>
-              <a href="https://github.com/a2aproject/a2a-dotnet/pull/527" aria-label="A2A .NET SDK pull request 527: v1 push-notification storage and delivery">#527</a>
-              <a href="https://github.com/a2aproject/a2a-dotnet/releases/tag/v1.0.0-preview3">v1.0.0-preview3 release notes</a>
-              <span class="link-label">Java SDK</span>
-              <a href="https://github.com/a2aproject/a2a-java/pull/1174" aria-label="A2A Java SDK pull request 1174: preserve explicit JSON nulls">#1174</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Open Policy Agent</h3>
-              <span class="record-meta">Contributor</span>
-            </div>
-            <p>Four fixes for issues I reported: decision-log mask rules in the Go SDK, masking for array-rooted input and result, metrics and errors in the mask and drop policy input, and the <code>tls_use_system_certs</code> documentation. All four shipped in v1.22.0, credited as &ldquo;reported and authored by @girishkvs&rdquo;.</p>
-            <p class="record-links">
-              <span class="link-label">OPA</span>
-              <a href="https://github.com/open-policy-agent/opa/pull/9361" aria-label="Open Policy Agent pull request 9361: tls_use_system_certs documentation">#9361</a>
-              <a href="https://github.com/open-policy-agent/opa/pull/9362" aria-label="Open Policy Agent pull request 9362: decision log masking in the Go SDK">#9362</a>
-              <a href="https://github.com/open-policy-agent/opa/pull/9363" aria-label="Open Policy Agent pull request 9363: masking array-rooted input and result">#9363</a>
-              <a href="https://github.com/open-policy-agent/opa/pull/9364" aria-label="Open Policy Agent pull request 9364: metrics and error in mask and drop policy input">#9364</a>
-              <a href="https://github.com/open-policy-agent/opa/releases/tag/v1.22.0">v1.22.0 release notes</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>OpenTelemetry</h3>
-              <span class="record-meta">Contributor</span>
-            </div>
-            <p>Preserved partial output when Anthropic message streams fail in the Python GenAI instrumentation, and removed a stale feature-gate requirement from the Collector&rsquo;s <code>print-config</code> help text.</p>
-            <p class="record-links">
-              <span class="link-label">Python GenAI</span>
-              <a href="https://github.com/open-telemetry/opentelemetry-python-genai/pull/793" aria-label="OpenTelemetry Python GenAI instrumentation pull request 793: preserve partial output when streams fail">#793</a>
-              <span class="link-label">Collector</span>
-              <a href="https://github.com/open-telemetry/opentelemetry-collector/pull/16142" aria-label="OpenTelemetry Collector pull request 16142: print-config help text">#16142</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>AGNTCY</h3>
-              <span class="record-meta">Contributor</span>
-            </div>
-            <p>SLIM receive recovery, OASF scoped object validation and translation, and a CSIT test-workflow documentation fix.</p>
-            <p class="record-links">
-              <span class="link-label">SLIM</span>
-              <a href="https://github.com/agntcy/slim/pull/2128" aria-label="AGNTCY SLIM pull request 2128: receive recovery">#2128</a>
-              <span class="link-label">OASF</span>
-              <a href="https://github.com/agntcy/oasf/pull/512" aria-label="AGNTCY OASF pull request 512: scoped object validation and translation">#512</a>
-              <span class="link-label">CSIT</span>
-              <a href="https://github.com/agntcy/csit/pull/258" aria-label="AGNTCY CSIT pull request 258: test workflow instructions">#258</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>OpenBao</h3>
-              <span class="record-meta">Contributor</span>
-            </div>
-            <p>Added validation of HCL keys on the control-group identity block, and fixed two control-group documentation examples.</p>
-            <p class="record-links">
-              <span class="link-label">OpenBao</span>
-              <a href="https://github.com/openbao/openbao/pull/4561" aria-label="OpenBao pull request 4561: remove sudo from the controlled_capabilities example">#4561</a>
-              <a href="https://github.com/openbao/openbao/pull/4584" aria-label="OpenBao pull request 4584: validate HCL keys on the control_group identity block">#4584</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Argo Workflows</h3>
-              <span class="record-meta">Contributor</span>
-            </div>
-            <p>Clarified in the docs how SSO RBAC namespace delegation matches service accounts, with a backport to 4.1.</p>
-            <p class="record-links">
-              <span class="link-label">Argo Workflows</span>
-              <a href="https://github.com/argoproj/argo-workflows/pull/17580" aria-label="Argo Workflows pull request 17580: SSO RBAC namespace delegation documentation">#17580</a>
-              <a href="https://github.com/argoproj/argo-workflows/pull/17606" aria-label="Argo Workflows pull request 17606: backport of 17580 to 4.1">#17606</a>
-            </p>
-          </article>
-          <article class="record" id="contributions">
-            <div class="record-heading">
-              <h3>Developer tooling</h3>
-              <span class="record-meta">VS Code &middot; GitHub Copilot SDK</span>
-            </div>
-            <p>Contributed merged MCP server lifecycle fixes to VS Code and improved the packaging of Copilot CLI runtime assets in the GitHub Copilot SDK.</p>
-            <p class="record-links">
-              <span class="link-label">VS Code</span>
-              <a href="https://github.com/microsoft/vscode/pull/333443" aria-label="VS Code pull request 333443: avoid stopping equivalent MCP servers">#333443</a>
-              <a href="https://github.com/microsoft/vscode/pull/334412" aria-label="VS Code pull request 334412: resolve MCP lifecycle IDs">#334412</a>
-            </p>
-            <p class="record-links">
-              <span class="link-label">Copilot SDK</span>
-              <a href="https://github.com/microsoft/copilot-sdk/commit/806b1b1cc1bdfd618953235be6c4ce1b0d53aced" aria-label="GitHub Copilot SDK pull request 2557, merged commit: package CLI runtime assets">#2557</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Open now</h3>
-              <span class="record-meta">Under review</span>
-            </div>
-            <p>A CSIT test for A2A transport recovery, an OpenBao control-group validation fix, and two VS Code fixes.</p>
-            <p class="record-links">
-              <span class="link-label">CSIT</span>
-              <a href="https://github.com/agntcy/csit/pull/259" aria-label="AGNTCY CSIT pull request 259: A2A transport recovery test">#259</a>
-              <span class="link-label">OpenBao</span>
-              <a href="https://github.com/openbao/openbao/pull/4585" aria-label="OpenBao pull request 4585: validate controlled_capabilities against path capabilities">#4585</a>
-              <span class="link-label">VS Code</span>
-              <a href="https://github.com/microsoft/vscode/pull/334411" aria-label="VS Code pull request 334411: activate lazy MCP providers in Agent Customizations">#334411</a>
-              <a href="https://github.com/microsoft/vscode/pull/335905" aria-label="VS Code pull request 335905: isolate CopilotAgent tests from COPILOT_HOME">#335905</a>
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="profile-section" id="security" aria-labelledby="security-title">
-        <div class="section-label">
-          <h2 id="security-title">Security research</h2>
-          <p>Public credits from coordinated disclosure.</p>
-        </div>
-        <div class="section-content">
-          <p>Independent research under my personal GitHub account, through each project&rsquo;s coordinated disclosure process.</p>
-          <article class="record">
-            <div class="record-heading">
-              <h3>CPython</h3>
-              <span class="record-meta">CVE-2026-107784 &middot; Medium</span>
-            </div>
-            <p>Reported that <code>tarfile</code> extraction filters accepted drive-relative paths on Windows. My fix was more targeted for the report I raised; as a maintainer, Gregory P. Smith expanded it to cover more cases. The advisory credits me as reporter.</p>
-            <p class="record-links">
-              <a href="https://www.cve.org/CVERecord?id=CVE-2026-107784">CVE record</a>
-              <a href="https://mail.python.org/archives/list/security-announce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGDAS/">Python security announcement</a>
-              <a href="https://github.com/python/cpython/issues/161323">Issue #161323</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>External Secrets Operator</h3>
-              <span class="record-meta">GHSA-ghx2-3pvr-6px5 &middot; High</span>
-            </div>
-            <p>Reported a bypass of a disabled <code>ClusterSecretStore</code> reconciler through <code>sourceRef.storeRef</code>. Fixed in v2.15.0; the advisory credits me as reporter.</p>
-            <p class="record-links">
-              <a href="https://github.com/external-secrets/external-secrets/security/advisories/GHSA-ghx2-3pvr-6px5">Advisory</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Open Policy Agent</h3>
-              <span class="record-meta">v1.22.0</span>
-            </div>
-            <p>Reported four issues in decision-log masking and TLS documentation, and wrote the fixes. The release notes credit each one as &ldquo;reported and authored by @girishkvs&rdquo;.</p>
-            <p class="record-links">
-              <a href="https://github.com/open-policy-agent/opa/releases/tag/v1.22.0">Release notes</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Keycloak</h3>
-              <span class="record-meta">Issue #54046</span>
-            </div>
-            <p>Reported that the Trusted Hosts client registration policy did not constrain <code>post_logout_redirect_uris</code>. Fixed, and backported to 26.8.</p>
-            <p class="record-links">
-              <a href="https://github.com/keycloak/keycloak/issues/54046">Issue #54046</a>
-              <a href="https://github.com/keycloak/keycloak/pull/55040">26.8 backport</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Fluent Bit</h3>
-              <span class="record-meta">v5.2.0</span>
-            </div>
-            <p>Reported three issues fixed in v5.2.0. The release announcement credits me as reporter and contributor.</p>
-            <p class="record-links">
-              <a href="https://fluentbit.io/announcements/v5.2.0/">Release announcement</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Ghidra</h3>
-              <span class="record-meta">Issue #10292</span>
-            </div>
-            <p>Reported that the UNC check on library paths missed forward-slash paths. The Ghidra team fixed it for 12.3.</p>
-            <p class="record-links">
-              <a href="https://github.com/NationalSecurityAgency/ghidra/issues/10292">Issue #10292</a>
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="profile-section" id="standards" aria-labelledby="standards-title">
-        <div class="section-label">
-          <h2 id="standards-title">Standards &amp; communities</h2>
-          <p>Protocol work and community participation.</p>
-        </div>
-        <div class="section-content">
-          <article class="record" id="ietf">
-            <div class="record-heading">
-              <h3>IETF</h3>
-              <span class="record-meta">Internet-Draft author &middot; Participant</span>
-            </div>
-            <p>Author of <em>Preserving Evaluation State in Agent Protocol Decisions</em>, an individual Internet-Draft first posted in October 2026 and now at revision -03. As of November 2026, nine drafts by other authors reference it, eight name me in their acknowledgements, and four use text or review points I proposed.</p>
-            <p>Contribute to agent-protocol and charter discussions on dialog lifecycles, uncertain execution outcomes, authorization context, and bounds on agent actions and spending. Also take part in WIMSE and DAWN discussions.</p>
-            <p class="record-links">
-              <a href="https://datatracker.ietf.org/doc/draft-konda-agentproto-evaluation-state/">Draft on Datatracker</a>
-              <a href="https://datatracker.ietf.org/doc/draft-konda-agentproto-evaluation-state/referencedby/">Drafts that reference it</a>
-              <a href="https://github.com/girishkvs/ietf-agent-evidence">Test cases</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Model Context Protocol</h3>
-              <span class="record-meta">Contributor &middot; Community participant</span>
-            </div>
-            <p>
-              Participate in the Skills Over MCP community and the SDK,
-              Transports, Interceptors, and Agents channels. My proposal for
-              bounded views of a running task&rsquo;s output is open as a SEP
-              for MCP Tasks.
-            </p>
-            <p class="record-links">
-              <span class="link-label">Tasks SEP</span>
-              <a href="https://github.com/modelcontextprotocol/ext-tasks/pull/38" aria-label="MCP Tasks pull request 38: SEP for bounded task-output views">#38</a>
-              <span class="link-label">Agents interest group</span>
-              <a href="https://github.com/modelcontextprotocol/agents-ig/pull/30" aria-label="MCP Agents interest group pull request 30: bounded task-output views">#30</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Agent2Agent (A2A)</h3>
-              <span class="record-meta">Community participant &middot; SDK contributor</span>
-            </div>
-            <p>Participate in the A2A community and SDK discussions.</p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>OpenTelemetry</h3>
-              <span class="record-meta">GenAI community participant &middot; Contributor</span>
-            </div>
-            <p>Participate in the GenAI instrumentation and semantic-conventions communities. Eligible to vote in the 2026 Governance Committee election as a member of standing. Two GenAI semantic-conventions changes are open.</p>
-            <p class="record-links">
-              <span class="link-label">GenAI semantic conventions</span>
-              <a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/542" aria-label="OpenTelemetry GenAI semantic conventions pull request 542: inline byte sizes in Anthropic scenarios">#542</a>
-              <a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/767" aria-label="OpenTelemetry GenAI semantic conventions pull request 767: record OpenAI blob content as raw bytes">#767</a>
-              <span class="link-label">2026 election</span>
-              <a href="https://github.com/open-telemetry/community/issues/3677#issuecomment-6320969534">Voter list</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>AGNTCY</h3>
-              <span class="record-meta">Core community participant &middot; Contributor</span>
-            </div>
-            <p>Participate in the Core working-group community, including SLIM and Agent Directory channels.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="profile-section" id="talks" aria-labelledby="talks-title">
-        <div class="section-label">
-          <h2 id="talks-title">Speaking</h2>
-          <p>Reliability and agent infrastructure.</p>
-        </div>
-        <div class="section-content">
-          <article class="record">
-            <h3>Paper talks</h3>
-            <p>Presenting both accepted papers.</p>
-            <ul class="event-list" aria-label="Upcoming paper talks">
-              <li id="woais-2026-12-14"><time datetime="2026-12-14">14 Dec 2026</time><a href="https://www.serverlesscomputing.org/woais2/program.html">WoAIS &rsquo;26 at ACM/IFIP Middleware &middot; Upcoming &middot; Remote</a></li>
-              <li id="wllfm-2026-12-15"><time datetime="2026-12-15">15 Dec 2026</time><a href="https://appliedmachinelearning-lab.github.io/wllfm2026/">WLLFM 2026 at IEEE BigData, Phoenix &middot; Upcoming</a></li>
-            </ul>
-          </article>
-          <article class="record">
-            <h3>Sub-Agents Are a Distributed System (And Nobody Gave You a Consistency Model)</h3>
-            <p>Treating sub-agent hand-offs as a distributed system, and a consistency model for sub-agents that touch real systems.</p>
-            <ul class="event-list" aria-label="AI Engineer CODE Summit appearance">
-              <li id="aie-code-2026-11-10">
-                <time datetime="2026-11-10">10 Nov 2026</time>
-                <div class="event-links">
-                  <a href="https://ai.engineer/code/2026/talks/online-subagent-distributed-systems">AI Engineer CODE Summit 2026 &middot; Online track &middot; Talk page</a>
-                  <a href="https://www.youtube.com/watch?v=DxP5aW4VknQ">Recording (YouTube)</a>
-                  <a href="https://www.youtube.com/watch?v=ZZ19zhYnDKY&amp;t=23874s">Day 1 livestream (YouTube)</a>
-                </div>
-              </li>
-            </ul>
-          </article>
-          <article class="record">
-            <h3>A Thousand Alerts a Day, and One Real Incident Hiding In Them</h3>
-            <p>Separating alert routing from investigation, and keeping human judgment where it matters.</p>
-            <ul class="event-list" aria-label="Confirmed SREday appearances">
-              <li id="sreday-sf-2026-10-02">
-                <time datetime="2026-10-02">02 Oct 2026</time>
-                <div class="event-links">
-                  <a href="https://sreday.com/2026-san-francisco-q4/Girish_Konda_Microsoft_A_Thousand_Alerts_a_Day__and_One_Real_Incident_Hiding_In_Them.html#speakers-section">SREday San Francisco &middot; Presented &middot; Talk &amp; bio</a>
-                  <a href="/talks/sreday-san-francisco-2026-10-02.pdf" type="application/pdf">Slides (PDF, 15 pages)</a>
-                </div>
-              </li>
-              <li id="sreday-dallas-2026-10-23"><time datetime="2026-10-23">23 Oct 2026</time><a href="https://sreday.com/2026-dallas-q4/Girish_Konda_Microsoft_A_Thousand_Alerts_a_Day__and_One_Real_Incident_Hiding_In_Them.html#speakers-section">SREday Dallas &middot; Presented &middot; Talk &amp; bio</a></li>
-            </ul>
-          </article>
-          <article class="record">
-            <h3>Your Agent Is Confidently Wrong: Guardrails for Agentic AI in Real Engineering Work</h3>
-            <p>Feature flags and guardrails for agentic AI in engineering workflows.</p>
-            <ul class="event-list" aria-label="Confirmed Conf42 appearance">
-              <li id="conf42-ff-2026-10-15">
-                <time datetime="2026-10-15">15 Oct 2026</time>
-                <div class="event-links">
-                  <a href="https://www.conf42.com/Feature_Flags_2026_Girish_Konda_agent_guardrails_ai">Conf42 Feature Flags &middot; Presented &middot; Talk &amp; bio</a>
-                  <a href="https://www.youtube.com/watch?v=9VbGcnTuUCk">Recording (YouTube)</a>
-                  <a href="/talks/conf42-feature-flags-2026-10-15.pdf" type="application/pdf">Slides (PDF, 24 pages)</a>
-                </div>
-              </li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="profile-section" id="service" aria-labelledby="service-title">
-        <div class="section-label">
-          <h2 id="service-title">Reviewing &amp; service</h2>
-          <p>Peer review, judging, and community.</p>
-        </div>
-        <div class="section-content">
-          <article class="record">
-            <div class="record-heading">
-              <h3>AAAI 2027 workshops</h3>
-              <span class="record-meta">Reviewer &middot; 2027</span>
-            </div>
-            <p>Agentic Software Engineering; Security and Privacy Foundations for LLMs; Trustworthy Evolution of AI Agents.</p>
-            <p class="record-links">
-              <a href="https://agenticse-aaai.github.io/">AgenticSE</a>
-              <a href="https://spf-llm-2026.github.io/spf-llm-workshop.github.io/">SPF-LLM</a>
-              <a href="https://trust4rsi-agent.github.io/AAAI2027/">TEA-OS</a>
-            </p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3><a href="https://hcrs2027.github.io/">HCRS Workshop at WWW 2027</a></h3>
-              <span class="record-meta">Reviewer &middot; 2027</span>
-            </div>
-            <p>Human-Centered Recommender Systems.</p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3><a href="https://evalscience.org/">AgentEvalSci 2026 Symposium</a></h3>
-              <span class="record-meta">Reviewer &middot; 2026</span>
-            </div>
-            <p>Agent Evaluation Science.</p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3><a href="https://clea-neurips.github.io/">CLEA Workshop at NeurIPS 2026</a></h3>
-              <span class="record-meta">Reviewer &middot; 2026</span>
-            </div>
-            <p>Continual Learning for Enterprise AI Agents.</p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3><a href="https://ieeeaccess.ieee.org/">IEEE Access</a></h3>
-              <span class="record-meta">Reviewer &middot; 2026</span>
-            </div>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3><a href="https://www.siia.net/codie-awards/">SIIA CODiE Awards</a></h3>
-              <span class="record-meta">Judge &middot; 2026</span>
-            </div>
-            <p>Round 1 judge for the 2026 Leadership &amp; Impact Awards.</p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3><a href="https://globeeawards.com/">Globee Awards</a></h3>
-              <span class="record-meta">Judge &middot; 2026</span>
-            </div>
-            <p>Judge for the Innovation, Leadership, Business, and Impact programs.</p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3><a href="https://lynnwood.aitinkerers.org/">AI Tinkerers Lynnwood</a></h3>
-              <span class="record-meta">Chapter organizer &middot; 2026</span>
-            </div>
-            <p>Part of the organizing team for the Lynnwood chapter.</p>
-          </article>
-          <article class="record">
-            <div class="record-heading">
-              <h3>Professional memberships</h3>
-              <span class="record-meta">ACM &middot; IEEE</span>
-            </div>
           </article>
         </div>
       </section>
